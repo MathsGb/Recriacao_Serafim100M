@@ -1,0 +1,2 @@
+modelo,base,configuracao,split,n_pares,spearman_artigo,spearman_csv_autores,spearman_reproduzido,diferenca_absoluta_artigo,diferenca_absoluta_csv_autores
+PORTULAN/serafim-900m-portuguese-pt-sentence-encoder,nilc-nlp/assin2,,test,2448,0.8267,0.8266509159141969,0.8266516661582917,4.8333841708325664e-05,7.502440947382283e-07

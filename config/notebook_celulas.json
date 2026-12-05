@@ -1,0 +1,64 @@
+{
+  "notebook": "projeto.ipynb",
+  "numeracao": "Posição absoluta, começando em 1; inclui Markdown e código.",
+  "resultados": {
+    "assin2": {
+      "cell_id": "resultado-100m-assin2",
+      "numero_celula": 6
+    },
+    "assin-ptbr": {
+      "cell_id": "resultado-100m-assin-ptbr",
+      "numero_celula": 8
+    },
+    "assin-ptpt": {
+      "cell_id": "resultado-100m-assin-ptpt",
+      "numero_celula": 10
+    },
+    "stsb-pt": {
+      "cell_id": "resultado-100m-stsb-pt",
+      "numero_celula": 12
+    },
+    "iris-sts": {
+      "cell_id": "resultado-100m-iris-sts",
+      "numero_celula": 14
+    },
+    "335m-assin2": {
+      "cell_id": "resultado-335m-assin2",
+      "numero_celula": 20
+    },
+    "335m-assin-ptbr": {
+      "cell_id": "resultado-335m-assin-ptbr",
+      "numero_celula": 22
+    },
+    "335m-assin-ptpt": {
+      "cell_id": "resultado-335m-assin-ptpt",
+      "numero_celula": 24
+    },
+    "335m-stsb-pt": {
+      "cell_id": "resultado-335m-stsb-pt",
+      "numero_celula": 26
+    },
+    "335m-iris-sts": {
+      "cell_id": "resultado-335m-iris-sts",
+      "numero_celula": 28
+    },
+    "900m-assin2": {
+      "cell_id": "resultado-900m-assin2",
+      "numero_celula": 33
+    }
+  },
+  "resumos": {
+    "100m": {
+      "cell_id": "resumo-100m",
+      "numero_celula": 16
+    },
+    "335m": {
+      "cell_id": "resumo-335m",
+      "numero_celula": 30
+    },
+    "900m": {
+      "cell_id": "resumo-900m",
+      "numero_celula": 35
+    }
+  }
+}

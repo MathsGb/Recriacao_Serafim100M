@@ -1,0 +1,12 @@
+.venv
+.cache/
+__pycache__/
+.ipynb_checkpoints/
+.venv*/
+.pytest_cache/
+*.py[cod]
+modelos/
+*.safetensors
+*.bin
+*.pt
+*.ckpt

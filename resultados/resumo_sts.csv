@@ -1,0 +1,16 @@
+base,pares_teste,spearman_artigo,spearman_autores,spearman_reproduzido,diferenca_absoluta_artigo,coincide_4_casas,inferencia_segundos,executado_em,origem_nesta_rodada,modelo,status
+ASSIN2,2448.0,0.8214,0.821371592641844,0.8213710864024795,2.8913597520552337e-05,True,5.449996400013333,2026-10-26T22:11:10.922125-03:00,resultado anterior conferido,Serafim 100M,concluído
+ASSIN PT-BR,2000.0,0.7871,0.7870871975961616,0.7870871975961616,1.2802403838385601e-05,True,6.470150899986038,2026-10-26T22:15:15.763131-03:00,resultado anterior conferido,Serafim 100M,concluído
+ASSIN PT-PT,2000.0,0.8119,0.8118871090104925,0.8118871090104925,1.289098950740808e-05,True,6.270694899983937,2026-10-26T22:22:08.571246-03:00,resultado anterior conferido,Serafim 100M,concluído
+STSb em português,1379.0,0.835,0.8350147216142669,0.8350121025549754,1.2102554975412794e-05,True,3.9285351000144146,2026-10-26T22:29:54.942989-03:00,resultado anterior conferido,Serafim 100M,concluído
+IRIS-STS,556.0,0.829,0.8290070034535971,0.8290070034535971,7.0034535971652545e-06,True,3.1216872000077274,2026-10-26T22:30:03.826212-03:00,resultado anterior conferido,Serafim 100M,concluído
+ASSIN2,2448.0,0.8323,0.8323475611585354,0.8323470718697676,,True,15.916088699974352,,resultado anterior conferido,Serafim 335M,concluído
+ASSIN PT-BR,2000.0,0.7978,0.7977713687011527,0.7977719320035619,,True,17.94327550000162,,resultado anterior conferido,Serafim 335M,concluído
+ASSIN PT-PT,2000.0,0.821,0.8210186770603135,0.8210186770603135,,True,18.11444040000788,,resultado anterior conferido,Serafim 335M,concluído
+STSb em português,1379.0,0.8486,0.8485618181849602,0.8485613710553667,,True,10.42317880000337,,resultado anterior conferido,Serafim 335M,concluído
+IRIS-STS,556.0,0.8226,0.8225747363740773,0.8225747363740773,,True,8.570297400001436,,resultado anterior conferido,Serafim 335M,concluído
+ASSIN2,2448.0,0.8267,0.8266509159141969,0.8266516661582917,,True,100.71778349997476,,resultado anterior conferido,Serafim 900M,concluído
+ASSIN PT-BR,,0.7883,,,,,,,,Serafim 900M,pendente
+ASSIN PT-PT,,0.8307,,,,,,,,Serafim 900M,pendente
+STSb em português,,0.857,,,,,,,,Serafim 900M,pendente
+IRIS-STS,,0.8231,,,,,,,,Serafim 900M,pendente

@@ -1,0 +1,10 @@
+{
+  "n_pairs": 2448,
+  "same_revisions_and_data": true,
+  "same_model_configuration": true,
+  "absolute_spearman_difference_cpu_cuda": 1.0510246855055527e-06,
+  "max_absolute_cosine_difference": 4.999999999588667e-07,
+  "mean_absolute_cosine_difference": 9.677696078333011e-08,
+  "observed_inference_time_ratio_cpu_over_cuda": 12.746474236173198,
+  "limitation": "Comparação de duas execuções únicas com versões diferentes de PyTorch. Tempos incluem a primeira inferência, sem aquecimento dedicado, e excluem download, carregamento e conferência do avaliador. Não é um benchmark controlado apenas do hardware."
+}

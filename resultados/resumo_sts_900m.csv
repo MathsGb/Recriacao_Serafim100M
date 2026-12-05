@@ -1,0 +1,6 @@
+modelo,base,status,pares_teste,spearman_artigo,spearman_autores,spearman_reproduzido,coincide_4_casas,inferencia_segundos,origem_nesta_rodada
+Serafim 900M,ASSIN2,concluído,2448.0,0.8267,0.8266509159141969,0.8266516661582917,True,100.71778349997476,resultado anterior conferido
+Serafim 900M,ASSIN PT-BR,pendente,,0.7883,,,,,
+Serafim 900M,ASSIN PT-PT,pendente,,0.8307,,,,,
+Serafim 900M,STSb em português,pendente,,0.857,,,,,
+Serafim 900M,IRIS-STS,pendente,,0.8231,,,,,

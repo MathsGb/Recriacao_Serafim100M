@@ -1,0 +1,10 @@
+torch
+sentence-transformers
+datasets
+scipy
+pandas
+matplotlib
+nbformat
+nbclient
+ipykernel
+psutil

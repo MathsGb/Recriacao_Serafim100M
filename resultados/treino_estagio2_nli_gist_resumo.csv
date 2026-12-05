@@ -1,0 +1,6 @@
+base_id,base_label,variante,n_pares_teste,bertimbau_100m_base,nosso_estagio2_nli_gist,serafim_100m_artigo,ganho_sobre_base,diff_vs_serafim_100m
+assin2,ASSIN2,PT-BR,2448,0.6145,0.787292,0.8214,0.172792,-0.034108
+assin-ptbr,ASSIN PT-BR,PT-BR,2000,0.6442,0.762397,0.7871,0.118197,-0.024703
+assin-ptpt,ASSIN PT-PT,PT-PT,2000,0.5968,0.784076,0.8119,0.187276,-0.027824
+stsb-pt,STSb em português,PT-PT,1379,0.5388,0.806792,0.8350,0.267992,-0.028208
+iris-sts,IRIS-STS,PT-PT,556,0.6869,0.779369,0.8290,0.092469,-0.049631

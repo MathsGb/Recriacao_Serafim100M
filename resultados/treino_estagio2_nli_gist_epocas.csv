@@ -1,0 +1,6 @@
+step,epoca,eval_loss,eval_spearman_cosine,eval_pearson_cosine,melhor_checkpoint
+500,0.4000,,0.818522,0.811391,false
+1000,0.8000,,0.834048,0.827958,false
+1500,1.2000,,0.832709,0.824947,false
+2000,1.6000,,0.835514,0.828757,false
+2500,2.0000,,0.836644,0.830546,true

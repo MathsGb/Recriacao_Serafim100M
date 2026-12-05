@@ -1,0 +1,7 @@
+categoria,benchmark,metrica,referencia_serafim_100m,nosso_modelo,nosso_valor,diferenca,contexto
+STS (Absoluto),ASSIN PT-BR (2000 pares),Spearman,0.7871,Nosso Estágios 1->2->3 (STS),0.7896,+0.0025,Superação absoluta no conjunto de teste oficial (Tabela 3 do artigo)
+STS (Absoluto),ASSIN PT-BR (2000 pares),Spearman,0.7871,Nosso Estágios 1->2->3->4 (IR),0.7899,+0.0028,Superação absoluta mantida após especialização IR no mMARCO
+IR (Marco ~1.8k passos),mMARCO-PT dev.small (50k passagens),MRR@10,0.5461,Nosso Estágio 4 (step 1876 vs 1809),0.5949,+0.0488,Comparação no marco de ~1.800 passos (CSV oficial dos autores vs nosso treino)
+IR (Marco ~1.8k passos),mMARCO-PT dev.small (50k passagens),NDCG@10,0.5807,Nosso Estágio 4 (step 1876 vs 1809),0.6283,+0.0476,Comparação no marco de ~1.800 passos (CSV oficial dos autores vs nosso treino)
+IR (Marco ~1.8k passos),mMARCO-PT dev.small (50k passagens),Recall@10,0.7045,Nosso Estágio 4 (step 1876 vs 1809),0.7474,+0.0429,Comparação no marco de ~1.800 passos (CSV oficial dos autores vs nosso treino)
+IR (Marco ~1.8k passos),mMARCO-PT dev.small (50k passagens),Accuracy@1,0.4696,Nosso Estágio 4 (step 1876 vs 1809),0.5191,+0.0495,Comparação no marco de ~1.800 passos (CSV oficial dos autores vs nosso treino)

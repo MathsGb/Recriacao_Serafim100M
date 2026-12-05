@@ -1,0 +1,6 @@
+{
+  "model_id": "PORTULAN/serafim-900m-portuguese-pt-sentence-encoder",
+  "model_revision": "8b6aac1431bf56dd4b8f6a27a98ea78d3a7c5d31",
+  "dataset_id": "nilc-nlp/assin2",
+  "dataset_revision": "0ff9c86779e06855536d8775ce5550550e1e5a2d"
+}

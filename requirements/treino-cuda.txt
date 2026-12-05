@@ -1,0 +1,2 @@
+-r lock-cuda.txt
+accelerate==1.16.0

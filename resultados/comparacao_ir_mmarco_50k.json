@@ -1,0 +1,66 @@
+{
+  "dev_corpus_size": 50000,
+  "n_queries": 6980,
+  "resultados": [
+    {
+      "modelo_id": "bertimbau_cru",
+      "modelo_label": "BERTimbau 100M Cru",
+      "origem": "neuralmind/bert-base-portuguese-cased",
+      "mrr@10": 0.16492302269522907,
+      "ndcg@10": 0.1891214555005874,
+      "recall@10": 0.27793696275071633,
+      "map@100": 0.1682407995132987,
+      "accuracy@1": 0.11604584527220631,
+      "accuracy@3": 0.19126074498567336,
+      "accuracy@5": 0.22750716332378224,
+      "accuracy@10": 0.28868194842406875,
+      "tempo_s": 268.64,
+      "pico_vram_mib": 1882.4
+    },
+    {
+      "modelo_id": "nosso_estagio123_sts",
+      "modelo_label": "Nosso Estágios 1→2→3 (STS)",
+      "origem": "M:\\Desenvolvimento\\mineracao-texto-homolog\\mineracao-texto-homolog\\modelos\\estagio123_sts_cosent\\melhor_modelo",
+      "mrr@10": 0.28939685950788996,
+      "ndcg@10": 0.3211875692737106,
+      "recall@10": 0.4386341929321872,
+      "map@100": 0.2909087963127363,
+      "accuracy@1": 0.22320916905444127,
+      "accuracy@3": 0.3279369627507163,
+      "accuracy@5": 0.37593123209169055,
+      "accuracy@10": 0.4492836676217765,
+      "tempo_s": 270.47,
+      "pico_vram_mib": 2299.0
+    },
+    {
+      "modelo_id": "nosso_estagio4_ir",
+      "modelo_label": "Nosso Estágios 1→2→3→4 (IR)",
+      "origem": "M:\\Desenvolvimento\\mineracao-texto-homolog\\mineracao-texto-homolog\\modelos\\estagio4_ir_mmarco\\melhor_modelo",
+      "mrr@10": 0.5948421794696881,
+      "ndcg@10": 0.6282256763619568,
+      "recall@10": 0.7474570200573066,
+      "map@100": 0.5938887460059337,
+      "accuracy@1": 0.5189111747851003,
+      "accuracy@3": 0.6467048710601719,
+      "accuracy@5": 0.6977077363896849,
+      "accuracy@10": 0.7554441260744985,
+      "tempo_s": 3709.78,
+      "pico_vram_mib": 2299.0
+    },
+    {
+      "modelo_id": "serafim_100m_ir_oficial",
+      "modelo_label": "Serafim 100M IR Oficial",
+      "origem": "PORTULAN/serafim-100m-portuguese-pt-sentence-encoder-ir",
+      "mrr@10": 0.7912314663210065,
+      "ndcg@10": 0.8170062122205776,
+      "recall@10": 0.9086198662846228,
+      "map@100": 0.7887031213218595,
+      "accuracy@1": 0.7293696275071633,
+      "accuracy@3": 0.8378223495702005,
+      "accuracy@5": 0.8722063037249284,
+      "accuracy@10": 0.9127507163323783,
+      "tempo_s": 290.2,
+      "pico_vram_mib": 2299.0
+    }
+  ]
+}

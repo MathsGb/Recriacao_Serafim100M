@@ -1,0 +1,98 @@
+{
+  "experiment": "assin-ptbr",
+  "executed_at": "2026-10-26T22:15:15.763131-03:00",
+  "scope": "Avaliação dos pesos publicados; sem treinamento ou ajuste no teste.",
+  "hardware_and_versions": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "ram_gib": 31.71,
+    "torch_threads": 8,
+    "device": "cuda",
+    "requested_device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_memory_mib": 6143.5,
+    "gpu_compute_capability": [
+      8,
+      6
+    ],
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "cuda_runtime": "12.8",
+    "seed": 42,
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "sentence-transformers": "6.2.0",
+      "transformers": "5.21.0",
+      "datasets": "5.1.0",
+      "huggingface-hub": "2.3.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.0",
+      "nbclient": "0.11.0"
+    }
+  },
+  "revisions": {
+    "model_id": "PORTULAN/serafim-100m-portuguese-pt-sentence-encoder",
+    "model_revision": "e7a455266e3436f89d9509364ffb1a01fd9df999",
+    "dataset_id": "nilc-nlp/assin",
+    "dataset_config": "ptbr",
+    "dataset_revision": "6535e48351178e07ade013b05b69f0e35cb28bbb"
+  },
+  "dataset": {
+    "config": "ptbr",
+    "split": "test",
+    "n_pairs": 2000,
+    "fingerprint": "a4b71c7a937cad09",
+    "canonical_data_sha256": "d5cad3c6fd757dfd3320f4c830c6c8a0da6473cab80302c5d6b9ee7f5f895297",
+    "columns": [
+      "sentence_pair_id",
+      "premise",
+      "hypothesis",
+      "relatedness_score"
+    ],
+    "score_min": 1.0,
+    "score_max": 5.0,
+    "text_preprocessing": "Nenhum; textos originais, sem remoção ou amostragem."
+  },
+  "model": {
+    "embedding_dimension": 768,
+    "max_seq_length": 128,
+    "pooling": {
+      "embedding_dimension": 768,
+      "pooling_mode": "mean",
+      "include_prompt": true
+    },
+    "dtype": "torch.float32",
+    "device": "cuda:0",
+    "parameter_count": 108923136,
+    "architecture": "SentenceTransformer(\n  (0): Transformer({'transformer_task': 'feature-extraction', 'modality_config': {'text': {'method': 'forward', 'method_output_name': 'last_hidden_state'}}, 'module_output_name': 'token_embeddings', 'architecture': 'BertModel'})\n  (1): Pooling({'embedding_dimension': 768, 'pooling_mode': 'mean', 'include_prompt': True})\n)",
+    "default_prompt_name": null,
+    "prompts": {
+      "query": "",
+      "document": ""
+    }
+  },
+  "metrics": {
+    "spearman": 0.7870871975961616,
+    "pearson": 0.7975055016788981,
+    "paper_spearman": 0.7871,
+    "absolute_difference_paper": 1.2802403838385601e-05,
+    "same_at_four_decimals": true,
+    "batch_size": 32,
+    "inference_seconds": 6.470150899986038,
+    "peak_gpu_memory_mib": 469.81201171875,
+    "official_evaluator": {
+      "assin-ptbr-test_pearson_cosine": 0.7975055096170858,
+      "assin-ptbr-test_spearman_cosine": 0.7870871975961616
+    },
+    "official_manual_absolute_difference": 0.0,
+    "authors_csv_spearman": 0.7870871975961616,
+    "absolute_difference_authors_csv": 0.0
+  },
+  "authors_csv_sha256": "3f7174984430811581973a14ced83abfa166c5cb5a5c7df141cef22f3cd1b313",
+  "sources": {
+    "paper": "https://arxiv.org/abs/2407.19527",
+    "model": "https://huggingface.co/PORTULAN/serafim-100m-portuguese-pt-sentence-encoder/tree/e7a455266e3436f89d9509364ffb1a01fd9df999",
+    "dataset": "https://huggingface.co/datasets/nilc-nlp/assin/tree/6535e48351178e07ade013b05b69f0e35cb28bbb"
+  }
+}

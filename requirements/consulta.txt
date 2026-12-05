@@ -1,0 +1,7 @@
+# Consulta do notebook e validação dos CSVs; não instala PyTorch ou CUDA.
+numpy==2.5.4
+pandas==3.1.0
+scipy==1.18.1
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0

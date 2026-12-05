@@ -1,0 +1,2 @@
+modelo,base,configuracao,split,n_pares,spearman_artigo,spearman_csv_autores,spearman_reproduzido,diferenca_absoluta_artigo,diferenca_absoluta_csv_autores
+PORTULAN/serafim-335m-portuguese-pt-sentence-encoder,stjiris/IRIS_sts,,test,556,0.8226,0.8225747363740773,0.8225747363740773,2.526362592270015e-05,0.0

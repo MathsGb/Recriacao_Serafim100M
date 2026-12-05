@@ -1,0 +1,7 @@
+{
+  "model_id": "PORTULAN/serafim-100m-portuguese-pt-sentence-encoder",
+  "model_revision": "e7a455266e3436f89d9509364ffb1a01fd9df999",
+  "dataset_id": "stjiris/IRIS_sts",
+  "dataset_config": null,
+  "dataset_revision": "8adf343d347bdd749118363636419e77426882ce"
+}

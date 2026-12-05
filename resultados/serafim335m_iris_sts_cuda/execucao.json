@@ -1,0 +1,116 @@
+{
+  "experiment": "335m-iris-sts",
+  "executed_at": "2026-10-26T22:44:54.050583-03:00",
+  "scope": "Avaliação dos pesos publicados; sem treinamento ou ajuste no teste.",
+  "hardware_and_versions": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "ram_gib": 31.71,
+    "torch_threads": 8,
+    "device": "cuda",
+    "requested_device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_memory_mib": 6143.5,
+    "gpu_compute_capability": [
+      8,
+      6
+    ],
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "cuda_runtime": "12.8",
+    "seed": 42,
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "sentence-transformers": "6.2.0",
+      "transformers": "5.21.0",
+      "datasets": "5.1.0",
+      "huggingface-hub": "2.3.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.0",
+      "nbclient": "0.11.0"
+    }
+  },
+  "revisions": {
+    "model_id": "PORTULAN/serafim-335m-portuguese-pt-sentence-encoder",
+    "model_revision": "a01887015444f7599669c509447c5bdbce958916",
+    "dataset_id": "stjiris/IRIS_sts",
+    "dataset_config": null,
+    "dataset_revision": "8adf343d347bdd749118363636419e77426882ce"
+  },
+  "dataset": {
+    "config": null,
+    "split": "test",
+    "n_pairs": 556,
+    "fingerprint": "dc09190ff41b7271",
+    "canonical_data_sha256": "5cd5d4c013b5c01c223067b2df89a70fa72194c0fefbe5d23b0a5aa583d7e54b",
+    "columns": [
+      "sentence_pair_id",
+      "premise",
+      "hypothesis",
+      "relatedness_score"
+    ],
+    "source_columns": [
+      "sentence1",
+      "sentence2",
+      "relatedness_score",
+      "entailment_judgment"
+    ],
+    "column_mapping": {
+      "sentence1": "premise",
+      "sentence2": "hypothesis"
+    },
+    "id_policy": "Posição original no teste, começando em 1.",
+    "score_dtype": "float64",
+    "score_range": [
+      0,
+      5
+    ],
+    "score_min": 0.0051297503886343,
+    "score_max": 4.997004264409263,
+    "text_preprocessing": "Nenhum; textos originais, sem remoção ou amostragem."
+  },
+  "model": {
+    "model_id": "PORTULAN/serafim-335m-portuguese-pt-sentence-encoder",
+    "model_revision": "a01887015444f7599669c509447c5bdbce958916",
+    "embedding_dimension": 1024,
+    "max_seq_length": 128,
+    "pooling": {
+      "embedding_dimension": 1024,
+      "pooling_mode": "mean",
+      "include_prompt": true
+    },
+    "dtype": "torch.float32",
+    "device": "cuda:0",
+    "parameter_count": 334396416,
+    "architecture": "SentenceTransformer(\n  (0): Transformer({'transformer_task': 'feature-extraction', 'modality_config': {'text': {'method': 'forward', 'method_output_name': 'last_hidden_state'}}, 'module_output_name': 'token_embeddings', 'architecture': 'BertModel'})\n  (1): Pooling({'embedding_dimension': 1024, 'pooling_mode': 'mean', 'include_prompt': True})\n)",
+    "default_prompt_name": null,
+    "prompts": {
+      "query": "",
+      "document": ""
+    }
+  },
+  "metrics": {
+    "spearman": 0.8225747363740773,
+    "pearson": 0.8286983161183595,
+    "paper_spearman": 0.8226,
+    "absolute_difference_paper": 2.526362592270015e-05,
+    "same_at_four_decimals": true,
+    "batch_size": 32,
+    "inference_seconds": 8.570297400001436,
+    "peak_gpu_memory_mib": 1439.21875,
+    "official_evaluator": {
+      "335m-iris-sts-test_pearson_cosine": 0.8286983147214965,
+      "335m-iris-sts-test_spearman_cosine": 0.8225747363740773
+    },
+    "official_manual_absolute_difference": 0.0,
+    "authors_csv_spearman": 0.8225747363740773,
+    "absolute_difference_authors_csv": 0.0
+  },
+  "authors_csv_sha256": "d46efe76a0feb3b7bf0c3cc95e32bb32ff1895e42883c14889f40744c628f7fb",
+  "sources": {
+    "paper": "https://arxiv.org/abs/2407.19527",
+    "model": "https://huggingface.co/PORTULAN/serafim-335m-portuguese-pt-sentence-encoder/tree/a01887015444f7599669c509447c5bdbce958916",
+    "dataset": "https://huggingface.co/datasets/stjiris/IRIS_sts/tree/8adf343d347bdd749118363636419e77426882ce"
+  }
+}

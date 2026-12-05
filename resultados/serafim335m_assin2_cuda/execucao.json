@@ -1,0 +1,113 @@
+{
+  "experiment": "335m-assin2",
+  "executed_at": "2026-10-26T22:41:20.709441-03:00",
+  "scope": "Avaliação dos pesos publicados; sem treinamento ou ajuste no teste.",
+  "hardware_and_versions": {
+    "python": "3.14.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "ram_gib": 31.71,
+    "torch_threads": 8,
+    "device": "cuda",
+    "requested_device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_memory_mib": 6143.5,
+    "gpu_compute_capability": [
+      8,
+      6
+    ],
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "cuda_runtime": "12.8",
+    "seed": 42,
+    "packages": {
+      "torch": "2.11.0+cu128",
+      "sentence-transformers": "6.2.0",
+      "transformers": "5.21.0",
+      "datasets": "5.1.0",
+      "huggingface-hub": "2.3.0",
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "pandas": "3.1.0",
+      "nbclient": "0.11.0"
+    }
+  },
+  "revisions": {
+    "model_id": "PORTULAN/serafim-335m-portuguese-pt-sentence-encoder",
+    "model_revision": "a01887015444f7599669c509447c5bdbce958916",
+    "dataset_id": "nilc-nlp/assin2",
+    "dataset_revision": "0ff9c86779e06855536d8775ce5550550e1e5a2d"
+  },
+  "dataset": {
+    "config": null,
+    "split": "test",
+    "n_pairs": 2448,
+    "fingerprint": "a5dca3a8ddbaab28",
+    "canonical_data_sha256": "ba6ee73c0d0a5623c7693cd4d95a815c529f4a11db6eddc5a00b8150b4145d7e",
+    "columns": [
+      "sentence_pair_id",
+      "premise",
+      "hypothesis",
+      "relatedness_score"
+    ],
+    "source_columns": [
+      "sentence_pair_id",
+      "premise",
+      "hypothesis",
+      "relatedness_score",
+      "entailment_judgment"
+    ],
+    "column_mapping": {},
+    "id_policy": "ID original da base.",
+    "score_dtype": "float32",
+    "score_range": [
+      1,
+      5
+    ],
+    "score_min": 1.0,
+    "score_max": 5.0,
+    "text_preprocessing": "Nenhum; textos originais, sem remoção ou amostragem."
+  },
+  "model": {
+    "model_id": "PORTULAN/serafim-335m-portuguese-pt-sentence-encoder",
+    "model_revision": "a01887015444f7599669c509447c5bdbce958916",
+    "embedding_dimension": 1024,
+    "max_seq_length": 128,
+    "pooling": {
+      "embedding_dimension": 1024,
+      "pooling_mode": "mean",
+      "include_prompt": true
+    },
+    "dtype": "torch.float32",
+    "device": "cuda:0",
+    "parameter_count": 334396416,
+    "architecture": "SentenceTransformer(\n  (0): Transformer({'transformer_task': 'feature-extraction', 'modality_config': {'text': {'method': 'forward', 'method_output_name': 'last_hidden_state'}}, 'module_output_name': 'token_embeddings', 'architecture': 'BertModel'})\n  (1): Pooling({'embedding_dimension': 1024, 'pooling_mode': 'mean', 'include_prompt': True})\n)",
+    "default_prompt_name": null,
+    "prompts": {
+      "query": "",
+      "document": ""
+    }
+  },
+  "metrics": {
+    "spearman": 0.8323470718697676,
+    "pearson": 0.8601521360745027,
+    "paper_spearman": 0.8323,
+    "absolute_difference_paper": 4.7071869767600916e-05,
+    "same_at_four_decimals": true,
+    "batch_size": 32,
+    "inference_seconds": 15.916088699974352,
+    "peak_gpu_memory_mib": 1340.076171875,
+    "official_evaluator": {
+      "335m-assin2-test_pearson_cosine": 0.8601521304939796,
+      "335m-assin2-test_spearman_cosine": 0.8323481561630385
+    },
+    "official_manual_absolute_difference": 1.0842932708365893e-06,
+    "authors_csv_spearman": 0.8323475611585354,
+    "absolute_difference_authors_csv": 4.892887677243607e-07
+  },
+  "authors_csv_sha256": "229828151d4b9873c13d8f318fb76529c4bb11db564b6b86f0ecff853313bf5f",
+  "sources": {
+    "paper": "https://arxiv.org/abs/2407.19527",
+    "model": "https://huggingface.co/PORTULAN/serafim-335m-portuguese-pt-sentence-encoder/tree/a01887015444f7599669c509447c5bdbce958916",
+    "dataset": "https://huggingface.co/datasets/nilc-nlp/assin2/tree/0ff9c86779e06855536d8775ce5550550e1e5a2d"
+  }
+}

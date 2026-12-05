@@ -1,0 +1,6 @@
+modelo,base,spearman_artigo,status,pares_teste,spearman_autores,spearman_reproduzido,coincide_4_casas,inferencia_segundos,origem_nesta_rodada
+Serafim 335M,ASSIN2,0.8323,concluído,2448,0.8323475611585354,0.8323470718697676,True,15.916088699974352,resultado anterior conferido
+Serafim 335M,ASSIN PT-BR,0.7978,concluído,2000,0.7977713687011527,0.7977719320035619,True,17.94327550000162,resultado anterior conferido
+Serafim 335M,ASSIN PT-PT,0.821,concluído,2000,0.8210186770603135,0.8210186770603135,True,18.11444040000788,resultado anterior conferido
+Serafim 335M,STSb em português,0.8486,concluído,1379,0.8485618181849602,0.8485613710553667,True,10.42317880000337,resultado anterior conferido
+Serafim 335M,IRIS-STS,0.8226,concluído,556,0.8225747363740773,0.8225747363740773,True,8.570297400001436,resultado anterior conferido

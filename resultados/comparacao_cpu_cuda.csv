@@ -1,0 +1,3 @@
+dispositivo,torch,spearman,spearman_artigo,coincide_4_casas,inferencia_segundos,pico_memoria_gpu_mib
+cpu,2.14.1,0.821370035377794,0.8214,True,69.46823870000662,
+cuda,2.11.0+cu128,0.8213710864024795,0.8214,True,5.449996400013333,465.1142578125
